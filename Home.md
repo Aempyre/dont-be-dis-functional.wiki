@@ -6,7 +6,7 @@ The boss seemed impressed, but you didn't get it at all.
 
 Not to worry, sometimes people get something working but they don't really understand it, or they understand something but can't put it into words.  
 
-Don't be dis-functional, just learn from this repository!  
+Don't be dis-functional, just dip a cup or two from this well. 
 :-)
 
  
