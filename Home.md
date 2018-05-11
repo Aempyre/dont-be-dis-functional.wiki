@@ -8,7 +8,3 @@ Not to worry, sometimes people get something working but they don't really under
 
 Don't be dis-functional, just dip a cup or two from this well.  
 :-)
-
- 
-
-
